@@ -185,10 +185,7 @@ export default function AdminPanel({
             </button>
           </form>
 
-          <p className="mt-5 rounded-xl border border-amber-300/40 bg-white/50 px-3.5 py-2.5 text-center text-[11px] text-stone-600">
-            Default login: <span className="font-mono font-semibold text-amber-800">admin</span> /{' '}
-            <span className="font-mono font-semibold text-amber-800">almas@2026</span>
-          </p>
+        
         </div>
       </div>
     );

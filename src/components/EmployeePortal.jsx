@@ -139,10 +139,10 @@ export default function EmployeePortal({
             </button>
           </form>
 
-          <p className="mt-5 rounded-xl border border-amber-300/40 bg-white/50 px-3.5 py-2.5 text-center text-[11px] text-stone-600">
+          {/* <p className="mt-5 rounded-xl border border-amber-300/40 bg-white/50 px-3.5 py-2.5 text-center text-[11px] text-stone-600">
             Demo account: <span className="font-mono font-semibold text-amber-800">ALM001</span> /{' '}
             <span className="font-mono font-semibold text-amber-800">password123</span>
-          </p>
+          </p> */}
         </div>
       </div>
     );
